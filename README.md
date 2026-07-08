@@ -1,6 +1,3 @@
-# upi-concentration-risk-analysis
-51-month NPCI data analysis quantifying UPI market concentration (HHI avg. 3,612) across 87 apps using Python and statsmodels.
-
 # UPI Ecosystem Risk & Concentration Analysis
 **Research Internship Project · IIM Kozhikode · Supervised by Prof. Abhinav Anand**
 
@@ -28,6 +25,16 @@ The analysis spans **51 months of NPCI (National Payments Corporation of India) 
 | Paytm Payments Bank collapse | Lost **15.09 percentage points** after RBI action (Feb-24) — largest single-player shift in the dataset |
 | Volume growth | **+378%** (4,708 Mn → 22,491 Mn) — without reducing concentration |
 | March seasonal risk premium | **+12–19% above trend every year** — Q1 is highest-risk quarter for systemic outage impact |
+
+---
+
+## Charts
+
+| | |
+|---|---|
+| ![Market Growth](outputs/01_market_growth.png) | ![Top 5 Volume](outputs/02_top5_volume.png) |
+| ![Market Share](outputs/03_market_share.png) | ![HHI Trend](outputs/hhi_trend.png) |
+| ![Seasonal Decomposition](outputs/ts3_decomposition.png) | ![HHI Contribution](outputs/hhi_contribution_by_app.png) |
 
 ---
 
